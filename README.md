@@ -147,6 +147,9 @@ python send_fcm.py
 ---
 
 ## 📸 Screenshots
+![11](https://github.com/user-attachments/assets/2161b872-0212-4dd9-adec-bcbbe9574df1)
+![12](https://github.com/user-attachments/assets/161c0629-1038-48bf-a7a1-af8cb9a8aa70)
+![13](https://github.com/user-attachments/assets/8906ffe7-321d-4791-a77d-221220f8f499)
 
 ---
 
